@@ -62,3 +62,47 @@ h1,h2,h3,p {
     gap: 8px;
     background-color: rgb(111, 239, 143);
 }
+
+.noticias {
+    padding: 0;
+    display: grid;
+    gap: 16px;
+}
+
+.boto {
+    background-color: rgb(163, 237, 114);
+    padding: 16px;
+    border-radius: 6px;
+}
+
+.relacionats {
+    padding: 16px;
+    border-radius: 6px;
+    background-color: rgb(228, 119, 240);
+}
+
+@media (min-width: 1100px) {
+    .pagina{
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .cabecera {
+        grid-column: span 4; 
+    }
+
+    .imatge{
+        grid-column: span 2;
+    }
+
+    .noticias {
+        grid-column: span 2;
+    }
+
+    .relacionats{
+        grid-column: span 4;
+    }
+
+    .pie {
+        grid-column:  span 4;
+    }
+}
